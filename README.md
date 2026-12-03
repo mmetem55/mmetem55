@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi, I'm Mete <img src="https://media.githubusercontent.com/media/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="32" /></h1>
+<h1>Hi, I'm Mete 👋</h1>
 
 <a href="https://github.com/mmetem55">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=3DDC84&center=true&vCenter=true&width=520&height=32&lines=Android+Developer;Android+Apps+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;Android+Devices+%C2%B7+LineageOS" alt="Android Developer" />
@@ -68,11 +68,18 @@ I develop software for the Android ecosystem, from applications to the operating
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
+  <img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
 </p>
 <p align="center">
-  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
-  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" />
+  <img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mmetem55&theme=github-dark-blue&hide_border=true&background=0D1117&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84" alt="GitHub Streak" />
 </p>
 
 ---
