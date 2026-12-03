@@ -1,12 +1,19 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Mete&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Istanbul&descSize=17&descAlignY=60&animation=fadeIn" alt="Mete" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="mailto:mete.menderes34@gmail.com"><img src="https://img.shields.io/badge/Email-203a43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://vardimi.site"><img src="https://img.shields.io/badge/Website-203a43?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://buymeacoffee.com/mmetem55"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
-</p>
+<h1>Hi, I'm Mete <img src="https://media.githubusercontent.com/media/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="32" /></h1>
+
+<a href="https://github.com/mmetem55">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=3DDC84&center=true&vCenter=true&width=520&height=32&lines=Android+Developer;Android+Apps+%C2%B7+Kotlin+%C2%B7+Jetpack+Compose;Android+Devices+%C2%B7+LineageOS" alt="Android Developer" />
+</a>
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/Istanbul,%20T%C3%BCrkiye-161b22?style=flat-square&logo=googlemaps&logoColor=3DDC84" alt="Location" />
+<a href="mailto:mete.menderes34@gmail.com"><img src="https://img.shields.io/badge/mete.menderes34@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=3DDC84" alt="Email" /></a>
+<a href="https://vardimi.site"><img src="https://img.shields.io/badge/vardimi.site-161b22?style=flat-square&logo=googlechrome&logoColor=3DDC84" alt="Website" /></a>
+<a href="https://buymeacoffee.com/mmetem55"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-161b22?style=flat-square&logo=buymeacoffee&logoColor=FFDD00" alt="Buy Me a Coffee" /></a>
+
+</div>
 
 ---
 
@@ -61,8 +68,11 @@ I develop software for the Android ecosystem, from applications to the operating
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mmetem55&show_icons=true&hide_border=true&theme=tokyonight&hide_title=true" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmetem55&layout=compact&hide_border=true&theme=tokyonight&langs_count=6&hide_title=true" alt="Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details" />
+</p>
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
 </p>
 
 ---
@@ -72,8 +82,4 @@ I develop software for the Android ecosystem, from applications to the operating
   <a href="https://buymeacoffee.com/mmetem55">
     <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=mmetem55&button_colour=FFDD00&font_colour=000000&font_family=Inter&outline_colour=000000&coffee_colour=ffffff" alt="Buy Me a Coffee" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" alt="" />
 </p>
