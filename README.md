@@ -6,7 +6,7 @@
 <br />
 
 <a href="mailto:mete.menderes34@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=3DDC84" alt="Email" /></a>
-<a href="https://vardimi.site"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=googlechrome&logoColor=3DDC84" alt="Website" /></a>
+<a href="https://vardimi.site"><img src="https://img.shields.io/badge/vardimi.site-161b22?style=flat-square&logo=googlechrome&logoColor=3DDC84" alt="Website" /></a>
 <a href="https://buymeacoffee.com/mmetem55"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-161b22?style=flat-square&logo=buymeacoffee&logoColor=FFDD00" alt="Buy Me a Coffee" /></a>
 
 </div>
